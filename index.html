@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>WB Smart Redirect</title>
+</head>
+<body>
+
+<script>
+const SEARCH = "https://www.wildberries.ru/catalog/0/search.aspx?search=лонгслив%20облегающий";
+const PRODUCT = "https://www.wildberries.ru/catalog/284529226/detail.aspx";
+
+// Кладём поиск в историю
+history.replaceState(null, "", SEARCH);
+
+// Открываем карточку
+window.location.replace(PRODUCT);
+</script>
+
+</body>
+</html>
