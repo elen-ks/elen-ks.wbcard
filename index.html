@@ -2,20 +2,20 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>WB Smart Redirect</title>
-</head>
-<body>
+
+<title>WB Redirect</title>
+
+<meta http-equiv="refresh" content="0; url=https://www.wildberries.ru/catalog/284529226/detail.aspx">
 
 <script>
-const SEARCH = "https://www.wildberries.ru/catalog/0/search.aspx?search=лонгслив%20облегающий";
-const PRODUCT = "https://www.wildberries.ru/catalog/284529226/detail.aspx";
-
-// Кладём поиск в историю
-history.replaceState(null, "", SEARCH);
-
-// Открываем карточку
-window.location.replace(PRODUCT);
+history.replaceState(
+  null,
+  "",
+  "https://www.wildberries.ru/catalog/0/search.aspx?search=лонгслив%20облегающий"
+);
 </script>
+</head>
 
+<body>
 </body>
 </html>
